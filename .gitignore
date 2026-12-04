@@ -1,0 +1,21 @@
+# ---- CODESYS build artifacts and per-user state ----
+*.compileinfo
+*.bootinfo
+*.bootinfo_guids
+*.precompilecache
+*.opt
+*.~u
+*.core
+LOG/
+
+# ---- Office / OS temp files ----
+~$*
+.DS_Store
+Thumbs.db
+
+# ---- Installers and third-party downloads (too large, not my work) ----
+*.exe
+*.msi
+*.package
+CODESYS_*/
+mysql-connector-*/
